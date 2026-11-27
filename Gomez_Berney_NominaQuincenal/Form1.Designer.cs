@@ -169,7 +169,7 @@
             // cmbCargo
             // 
             cmbCargo.FormattingEnabled = true;
-            cmbCargo.Items.AddRange(new object[] { "Auxiliar - 180", "Tecnico - 250", "Supervisor - 350", "Gerente - 500" });
+            cmbCargo.Items.AddRange(new object[] { "Auxiliar", "Tecnico", "Supervisor", "Gerente" });
             cmbCargo.Location = new Point(88, 55);
             cmbCargo.Name = "cmbCargo";
             cmbCargo.Size = new Size(305, 28);
@@ -225,7 +225,7 @@
             grpResumen.Controls.Add(lblEmpleados);
             grpResumen.Location = new Point(599, 296);
             grpResumen.Name = "grpResumen";
-            grpResumen.Size = new Size(343, 247);
+            grpResumen.Size = new Size(370, 247);
             grpResumen.TabIndex = 3;
             grpResumen.TabStop = false;
             grpResumen.Text = "Resumen";
