@@ -61,7 +61,7 @@ namespace Gomez_Berney_NominaQuincenal
 
             lblBruto.Text = "RD$0.00";
             lbldeducciones.Text = "RD$ 0.00";
-            lblEmpleados.Text = "RD$ 0.00";
+            lblEmpleados.Text = "0";
             lblNeto.Text = "RD$ 0.00";
 
             chkTransporte.Checked = false;
@@ -105,7 +105,7 @@ namespace Gomez_Berney_NominaQuincenal
             int horas;
 
 
-            if (nombre == "")
+            if (string.IsNullOrWhiteSpace(nombre))
             { 
                 MessageBox.Show("ingrese el nombre del empleado");
                 return;
@@ -113,6 +113,11 @@ namespace Gomez_Berney_NominaQuincenal
             if (!rdbFijo.Checked && !rdbTemporal.Checked)
             {
                 MessageBox.Show("Seleccione el tipo de contrato");
+                return;
+            }
+            if(cmbCargo.SelectedIndex == -1)
+            {
+                MessageBox.Show("Seleccione un cargo");
                 return;
             }
             if (!int.TryParse(txtHoras.Text, out horas) ||
@@ -124,7 +129,7 @@ namespace Gomez_Berney_NominaQuincenal
 
             decimal tarifa = 0;
             if (cargo == "Auxiliar")
-                tarifa = 100;
+                tarifa = 180;
             else if (cargo == "Tecnico")
                 tarifa = 250;
             else if (cargo == "Supervisor")
@@ -183,5 +188,5 @@ namespace Gomez_Berney_NominaQuincenal
 
         }
     }
-}
+
 
