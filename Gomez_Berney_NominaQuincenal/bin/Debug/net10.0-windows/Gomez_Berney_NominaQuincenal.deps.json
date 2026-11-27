@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Gomez_Berney_NominaQuincenal/1.0.0": {
+        "runtime": {
+          "Gomez_Berney_NominaQuincenal.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Gomez_Berney_NominaQuincenal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

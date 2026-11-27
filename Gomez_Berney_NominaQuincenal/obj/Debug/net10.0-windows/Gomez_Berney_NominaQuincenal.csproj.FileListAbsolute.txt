@@ -1,0 +1,17 @@
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\bin\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.exe
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\bin\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.deps.json
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\bin\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.runtimeconfig.json
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\bin\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.dll
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\bin\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.pdb
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.NominaQuincenal.resources
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.dll
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\refint\Gomez_Berney_NominaQuincenal.dll
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.pdb
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Berney_NominaQuincenal.genruntimeconfig.cache
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\ref\Gomez_Berney_NominaQuincenal.dll
+C:\Users\Lenovo\source\repos\Gomez_Berney_NominaQuincenal\Gomez_Berney_NominaQuincenal\obj\Debug\net10.0-windows\Gomez_Be.A867A85E.Up2Date
